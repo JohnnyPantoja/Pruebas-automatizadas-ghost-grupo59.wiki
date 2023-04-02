@@ -1,6 +1,6 @@
-Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
+# Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
 
-# Entregables semana 1
+## Entregables semana 1
 ----------
 1. [Sistema para registro de incidencias en línea](Sistema-para-registro-de-incidencias-en-línea)
 2. Listado de funcionalidades identificadas
@@ -10,4 +10,3 @@ Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
 6. Modelo de GUI del sistema (interfaces y transiciones)
 7. Modelo de dominio
 8. Reporte en formato PDF que incluye toda la información anterior o tiene enlaces al respectivo archivo
-
