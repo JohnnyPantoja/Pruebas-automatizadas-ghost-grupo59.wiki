@@ -1,4 +1,4 @@
-# Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
+# Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki
 
 ## Entregables semana 1
 ----------
