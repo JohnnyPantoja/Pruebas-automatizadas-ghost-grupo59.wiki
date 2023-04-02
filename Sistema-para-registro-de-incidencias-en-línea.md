@@ -1,0 +1,1 @@
+Para registrar las incidencias de Ghost se utiliza GitHub con acceso publico
