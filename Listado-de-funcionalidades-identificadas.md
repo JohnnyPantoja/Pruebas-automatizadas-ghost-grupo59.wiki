@@ -1,0 +1,1 @@
+- Listado de funcionalidades identificadas. Se debe incluir una descripción breve en lenguaje natural de cada funcionalidad identificada. El listado debe incluir mínimo 10 funcionalidades. 
