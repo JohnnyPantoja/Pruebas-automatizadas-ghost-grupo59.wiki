@@ -1,6 +1,4 @@
-#### Modelo Conceptual
-* [Enunciado del Proyecto](Enunciado-del-Proyecto)
-* [Modelo Conceptual Unificado](Modelo-conceptual-unificado)
+#### Entregables semana 1
+* [Sistema para registro de incidencias en línea](Sistema-para-registro-de-incidencias-en-línea)
+* [Listado de funcionalidades identificadas](Listado-de-funcionalidades-identificadas)
 ----------
-#### Historias de Usuario
-* [Historias de Usuario](Historia-de-usuario)
