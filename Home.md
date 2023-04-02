@@ -1,7 +1,7 @@
 Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
 
 # Entregables semana 1
-
+----------
 1. Sistema para registro de incidencias en línea
 2. Listado de funcionalidades identificadas
 3. Inventario de pruebas en el formato proporcionado
@@ -11,7 +11,3 @@ Welcome to the Pruebas-automatizadas-ghost-grupo59 wiki!
 7. Modelo de dominio
 8. Reporte en formato PDF que incluye toda la información anterior o tiene enlaces al respectivo archivo
 
-#### Modelo Conceptual
-* [Enunciado del Proyecto](Enunciado-del-Proyecto)
-* [Modelo Conceptual Unificado](Modelo-conceptual-unificado)
-----------
